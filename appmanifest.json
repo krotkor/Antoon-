@@ -1,0 +1,17 @@
+{
+	"name": "Антон! С днем рождения!",
+	"short_name": "Антон! С днем рождения!",
+	"description": "",
+	"start_url": "index.html",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#ffffff",
+	"icons": [
+		{
+			"src": "icons/10580B76-BAFB-4485-8B20-D2F36AB047D1 (1)_128x128.png",
+			"sizes": "128x128",
+			"type": "image/png"
+		}
+	],
+	"screenshots": []
+}
